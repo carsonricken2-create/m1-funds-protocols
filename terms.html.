@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms and Conditions | M1 Funds & Protocols</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: #253247;
+      background: #f5f7fa;
+      margin: 0;
+    }
+    header {
+      background: #101e35;
+      color: white;
+      padding: 25px 8%;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 35px;
+      background: white;
+      border: 1px solid #e1e6ed;
+      border-radius: 10px;
+    }
+    h2 { color: #183b63; margin-top: 30px; }
+    a { color: #183b63; }
+    footer { text-align: center; padding: 25px; color: #64748b; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>M1 FUNDS & PROTOCOLS</h1>
+  <p>Terms and Conditions</p>
+</header>
+
+<main>
+  <h2>1. Introduction</h2>
+  <p>
+    These Terms and Conditions describe the proposed terms governing
+    access to and use of the M1 Funds & Protocols website and related
+    digital services. By accessing the website, visitors agree to
+    comply with these terms.
+  </p>
+
+  <h2>2. Nature of Our Services</h2>
+  <p>
+    M1 Funds & Protocols is a financial technology initiative focused
+    on digital financial infrastructure, API connectivity, fund
+    infrastructure and payment technology integrations.
+  </p>
+  <p>
+    Services described on this website may be under development or
+    evaluation. Their availability depends on applicable agreements,
+    technical integrations, regulatory permissions and provider
+    approval.
+  </p>
+
+  <h2>3. No Banking or Investment Guarantee</h2>
+  <p>
+    Unless expressly agreed through an appropriately authorised
+    provider, M1 does not represent itself as a bank, deposit-taking
+    institution, investment manager, payment institution or custodian.
+    No deposits, investment returns or transaction outcomes are
+    guaranteed by this website.
+  </p>
+
+  <h2>4. Third-Party Providers</h2>
+  <p>
+    Certain proposed services may depend on third-party financial
+    institutions, payment processors, technology providers and
+    investment infrastructure providers. Those providers operate
+    under their own terms, eligibility requirements and policies.
+  </p>
+
+  <h2>5. User Responsibilities</h2>
+  <p>
+    Users must provide accurate information, protect their access
+    credentials, comply with applicable laws and avoid unauthorised,
+    fraudulent or unlawful use of the platform.
+  </p>
+
+  <h2>6. Security and Availability</h2>
+  <p>
+    We aim to develop secure and reliable systems. However, no digital
+    service can guarantee uninterrupted availability or absolute
+    security. Features may be modified, suspended or unavailable
+    during development and maintenance.
+  </p>
+
+  <h2>7. Intellectual Property</h2>
+  <p>
+    Website content, branding, designs and original materials
+    belonging to M1 Funds & Protocols may not be reproduced or
+    commercially used without permission.
+  </p>
+
+  <h2>8. Limitation of Liability</h2>
+  <p>
+    To the extent permitted by applicable law, M1 Funds & Protocols
+    shall not be liable for indirect losses arising from access to
+    this informational website or reliance on descriptions of
+    proposed services.
+  </p>
+
+  <h2>9. Changes to These Terms</h2>
+  <p>
+    These terms may be updated as the platform develops and its
+    services, contractual arrangements and legal obligations become
+    clearer.
+  </p>
+
+  <h2>10. Governing Law</h2>
+  <p>
+    The applicable governing law and dispute-resolution arrangements
+    will be specified in the final terms before commercial services
+    are launched.
+  </p>
+
+  <h2>11. Contact</h2>
+  <p>
+    For questions concerning these terms, contact:
+    [Insert official business email].
+  </p>
+
+  <p><strong>Document status:</strong> Preliminary draft for platform
+  development. This document requires legal review and completion
+  before being used as binding customer terms.</p>
+
+  <p><a href="index.html">Return to homepage</a></p>
+</main>
+
+<footer>
+  &copy; 2026 M1 Funds & Protocols.
+</footer>
+</body>
+</html>
