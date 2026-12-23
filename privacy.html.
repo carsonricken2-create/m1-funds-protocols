@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | M1 Funds & Protocols</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      color: #253247;
+      background: #f5f7fa;
+      margin: 0;
+    }
+    header {
+      background: #101e35;
+      color: white;
+      padding: 25px 8%;
+    }
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 35px;
+      background: white;
+      border: 1px solid #e1e6ed;
+      border-radius: 10px;
+    }
+    h2 { color: #183b63; margin-top: 30px; }
+    a { color: #183b63; }
+    footer { text-align: center; padding: 25px; color: #64748b; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>M1 FUNDS & PROTOCOLS</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+  <h2>1. Introduction</h2>
+  <p>
+    M1 Funds & Protocols recognises the importance of privacy and
+    responsible handling of personal information. This policy
+    explains how personal information may be collected, used,
+    protected and shared in connection with our website and
+    proposed financial technology services.
+  </p>
+
+  <h2>2. Information We May Collect</h2>
+  <p>Depending on the services implemented, information may include:</p>
+  <ul>
+    <li>Name and contact information.</li>
+    <li>Business and organisation details.</li>
+    <li>Account and transaction information.</li>
+    <li>Identity verification information where legally required.</li>
+    <li>Technical information such as device and website usage data.</li>
+  </ul>
+
+  <h2>3. How Information May Be Used</h2>
+  <p>Information may be used to:</p>
+  <ul>
+    <li>Provide and improve platform services.</li>
+    <li>Support account registration and administration.</li>
+    <li>Facilitate authorised financial service integrations.</li>
+    <li>Meet applicable legal and regulatory obligations.</li>
+    <li>Protect systems against fraud and unauthorised access.</li>
+    <li>Respond to customer enquiries.</li>
+  </ul>
+
+  <h2>4. Sharing of Information</h2>
+  <p>
+    Where necessary and lawful, information may be shared with
+    authorised financial institutions, payment providers, technology
+    partners, verification providers and regulatory or legal
+    authorities.
+  </p>
+  <p>
+    Information will not be sold to third parties for their
+    independent marketing purposes.
+  </p>
+
+  <h2>5. Data Security</h2>
+  <p>
+    We intend to implement appropriate technical and organisational
+    safeguards to protect personal information against unauthorised
+    access, loss, misuse or disclosure.
+  </p>
+
+  <h2>6. Data Retention</h2>
+  <p>
+    Personal information will be retained only for as long as
+    necessary for the relevant purposes or as required by applicable
+    law and contractual obligations.
+  </p>
+
+  <h2>7. User Rights</h2>
+  <p>
+    Subject to applicable law, individuals may have rights to access,
+    correct, delete or restrict the processing of their personal
+    information and to raise complaints with the relevant data
+    protection authority.
+  </p>
+
+  <h2>8. Third-Party Services</h2>
+  <p>
+    Our platform may connect with third-party services. Those
+    providers may have separate privacy policies and data handling
+    practices. Users should review the applicable policies before
+    using those services.
+  </p>
+
+  <h2>9. Cookies and Website Technologies</h2>
+  <p>
+    Our website may use cookies or similar technologies to support
+    functionality, security and website performance. Any such use
+    will be disclosed and managed in accordance with applicable law.
+  </p>
+
+  <h2>10. Policy Updates</h2>
+  <p>
+    This policy may be revised as our platform, services and legal
+    obligations develop. Updated versions will be published on this
+    page.
+  </p>
+
+  <h2>11. Contact</h2>
+  <p>
+    Privacy enquiries can be directed to:
+    [Insert official privacy contact email].
+  </p>
+
+  <p><strong>Document status:</strong> Preliminary draft for platform
+  development. This policy requires legal review and completion
+  before collecting personal information through commercial services.
+  </p>
+
+  <p><a href="index.html">Return to homepage</a></p>
+</main>
+
+<footer>
+  &copy; 2026 M1 Funds & Protocols.
+</footer>
+</body>
+</html>
